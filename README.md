@@ -1,8 +1,8 @@
 # WLocalRender
 
-这个仓库用于项目复盘和学习记录，归档一个本地验证过的 RenderDemo 示例，回顾「视频帧怎样从媒体线程走到 Qt Quick 画面」。它不是生产代码，也不打算作为组件发布。
+这个仓库用于项目复盘，回顾「视频帧怎样从媒体线程走到 Qt Quick 画面」。它不是实际的生产代码。
 
-示例基于 Qt 6.5+、桌面 OpenGL 3.3 Core、C++17 和 CMake，不需要摄像头、视频文件、Qt Multimedia 或网络。本机验证环境是 Qt 6.8.3 和 MinGW 13.1。离线图解文档 `docs/RenderDemo-Guide.html` 只保留在本地，没有提交。
+示例基于 Qt 6.5+、桌面 OpenGL 3.3 Core、C++17 和 CMake，不需要摄像头、视频文件、Qt Multimedia 或网络，底层数据全部依赖Mock数据。本机验证环境是 Qt 6.8.3 和 MinGW 13.1。离线图解文档 `docs/RenderDemo-Guide.html` 只保留在本地，没有提交。
 
 ## 运行
 
